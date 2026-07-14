@@ -183,3 +183,5 @@
 【收尾 50-65秒】
 （一个问题/一个行动）
 ```
+
+_via: github.com/jiner0330/short-video-script_
